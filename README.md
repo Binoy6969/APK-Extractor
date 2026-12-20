@@ -9,7 +9,7 @@
 - **Package:** `com.apkextractor.app`
 - **Version:** 1.1 (versionCode 2) · Android 8.0+ (API 26) · targetSdk 37
 - **Tech:** Kotlin + Jetpack Compose (Material 3), single module, no ads/analytics/network libraries
-- **Download:** [Releases](../../releases/latest) — signed APK, ready to sideload
+- **Download:** [Releases](https://github.com/Binoy6969/APK-Extractor/releases/latest) — signed APK, ready to sideload
 - **Privacy:** [PRIVACY_POLICY.md](PRIVACY_POLICY.md) — zero data collected, no internet permission
 - **License:** [MIT](LICENSE)
 
@@ -57,7 +57,7 @@
 
 ## Install
 
-1. Open [Releases](../../releases/latest) and download the latest `APK-Extractor-v*.apk`.
+1. Open [Releases](https://github.com/Binoy6969/APK-Extractor/releases/latest) and download the latest `APK-Extractor-v*.apk`.
 2. Tap the file and allow **Install unknown apps** for your browser/file manager if prompted.
 3. Launch **APK Extractor**. The first time you extract, pick a folder (for example
    `Download/Apk Extractor`).
