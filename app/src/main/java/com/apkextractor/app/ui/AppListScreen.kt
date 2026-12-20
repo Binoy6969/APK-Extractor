@@ -192,7 +192,15 @@ private fun MainTopBar(
             titleContentColor = onBrandColor,
             actionIconContentColor = onBrandColor
         ),
-        title = { Text("APK Extractor", fontWeight = FontWeight.Bold, fontSize = 20.sp) },
+        title = {
+            Text(
+                text = "Chettriz APK Extractor",
+                fontWeight = FontWeight.Bold,
+                fontSize = 18.sp,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+        },
         actions = {
             IconButton(onClick = onToggleSearch) {
                 Icon(

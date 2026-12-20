@@ -1,13 +1,15 @@
-# APK Extractor
+# Chettriz APK Extractor
+
+**Free, offline, ad-free Android app to pull the APK of any installed app — in seconds.**
+
+> Formerly published as *APK Extractor*.
 
 [![Build](https://github.com/Binoy6969/APK-Extractor/actions/workflows/build.yml/badge.svg)](https://github.com/Binoy6969/APK-Extractor/actions/workflows/build.yml)
 [![Release](https://img.shields.io/github/v/release/Binoy6969/APK-Extractor)](https://github.com/Binoy6969/APK-Extractor/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**Free, offline, ad-free Android app to pull the APK of any installed app — in seconds.**
-
 - **Package:** `com.apkextractor.app`
-- **Version:** 1.1 (versionCode 2) · Android 8.0+ (API 26) · targetSdk 37
+- **Version:** 1.2 (versionCode 3) · Android 8.0+ (API 26) · targetSdk 37
 - **Tech:** Kotlin + Jetpack Compose (Material 3), single module, no ads/analytics/network libraries
 - **Download:** [Releases](https://github.com/Binoy6969/APK-Extractor/releases/latest) — signed APK, ready to sideload
 - **Privacy:** [PRIVACY_POLICY.md](PRIVACY_POLICY.md) — zero data collected, no internet permission
@@ -57,9 +59,9 @@
 
 ## Install
 
-1. Open [Releases](https://github.com/Binoy6969/APK-Extractor/releases/latest) and download the latest `APK-Extractor-v*.apk`.
+1. Open [Releases](https://github.com/Binoy6969/APK-Extractor/releases/latest) and download the latest `Chettriz-APK-Extractor-v*.apk`.
 2. Tap the file and allow **Install unknown apps** for your browser/file manager if prompted.
-3. Launch **APK Extractor**. The first time you extract, pick a folder (for example
+3. Launch **Chettriz APK Extractor**. The first time you extract, pick a folder (for example
    `Download/Apk Extractor`).
 
 Requires Android 8.0 or newer. No root, Shizuku or ADB needed.

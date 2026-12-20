@@ -214,7 +214,7 @@ object Extractor {
 
     fun shareThisApp(context: Context) {
         runCatching {
-            val text = "APK Extractor — pull the APK of any installed app in seconds. (${context.packageName})"
+            val text = "Chettriz APK Extractor — pull the APK of any installed app in seconds. (${context.packageName})"
             val send = Intent(Intent.ACTION_SEND).apply {
                 type = "text/plain"
                 putExtra(Intent.EXTRA_TEXT, text)

@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2 — 20 December 2026
+
+- Renamed the app to **Chettriz APK Extractor** (launcher label, home toolbar, share text, README
+  and privacy policy). Package ID `com.apkextractor.app` is unchanged, so v1.2 installs as an
+  in-place update over v1.1.
+- Toolbar title sized to fit the longer name on narrow screens.
+- Version bumped to 1.2 (versionCode 3).
+
 ## v1.1 — 20 December 2026
 
 Bug-fix release found during a full code audit.

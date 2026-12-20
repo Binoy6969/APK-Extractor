@@ -1,8 +1,8 @@
-# Privacy Policy — APK Extractor
+# Privacy Policy — Chettriz APK Extractor
 
 **Last updated: 20 December 2026**
 
-APK Extractor (`com.apkextractor.app`) is a fully offline Android app. It collects, transmits and
+Chettriz APK Extractor (`com.apkextractor.app`) is a fully offline Android app. It collects, transmits and
 shares **no personal data**.
 
 ## What the app accesses
