@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.3 — 20 December 2026
+
+- **New app icon** — an adaptive launcher icon (background + foreground + monochrome for Android 13+
+  themed icons): a violet-to-cyan chip with a download arrow, white pins, colour-coded circuit
+  traces and a subtle technical grid on a deep blue gradient. Works with every launcher mask
+  (circle, squircle, rounded square) and includes a themed-icon variant.
+- Version bumped to 1.3 (versionCode 4).
+
 ## v1.2 — 20 December 2026
 
 - Renamed the app to **Chettriz APK Extractor** (launcher label, home toolbar, share text, README

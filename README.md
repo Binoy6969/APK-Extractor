@@ -1,3 +1,5 @@
+<img src="docs/icon.png" alt="Chettriz APK Extractor icon" width="96" align="right">
+
 # Chettriz APK Extractor
 
 **Free, offline, ad-free Android app to pull the APK of any installed app — in seconds.**
@@ -9,7 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 - **Package:** `com.apkextractor.app`
-- **Version:** 1.2 (versionCode 3) · Android 8.0+ (API 26) · targetSdk 37
+- **Version:** 1.3 (versionCode 4) · Android 8.0+ (API 26) · targetSdk 37
 - **Tech:** Kotlin + Jetpack Compose (Material 3), single module, no ads/analytics/network libraries
 - **Download:** [Releases](https://github.com/Binoy6969/APK-Extractor/releases/latest) — signed APK, ready to sideload
 - **Privacy:** [PRIVACY_POLICY.md](PRIVACY_POLICY.md) — zero data collected, no internet permission
