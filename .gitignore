@@ -1,0 +1,25 @@
+# Gradle / Android Studio
+*.iml
+.gradle/
+/local.properties
+.idea/
+build/
+.kotlin/
+captures/
+*.hprof
+.cxx/
+
+# Signing keys — never commit these
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# Local agent/tool config
+.antigem/
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.log
